@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ETU01",
+    "utilisateur_id": "U03",
+    "cne": "R130012345",
+    "filiere_id": "FIL_INFO",
+    "groupe_id": "GRP_INFO_1"
+  },
+  {
+    "id": "ETU02",
+    "utilisateur_id": "U04",
+    "cne": "R130054321",
+    "filiere_id": "FIL_INFO",
+    "groupe_id": "GRP_INFO_1"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ENS01",
+    "utilisateur_id": "U02",
+    "departement": "Génie Informatique",
+    "specialite": "Science des données",
+    "matieres_ids": [
+      "MAT_INFO_01",
+      "MAT_ELEC_01",
+      "MAT_MECA_01",
+      "MAT_BIO_01",
+      "MAT_GEO_01"
+    ]
+  }
+]

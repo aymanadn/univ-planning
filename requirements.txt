@@ -1,0 +1,6 @@
+flask
+pywebview
+pandas
+openpyxl
+reportlab
+matplotlib

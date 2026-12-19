@@ -1,0 +1,34 @@
+[
+  {
+    "id": "U01",
+    "nom": "El Idrissi",
+    "prenom": "Youssef",
+    "email": "y.elidrissi@moncampus.edu",
+    "mot_de_passe": "pbkdf2:sha256:600000$zs45482rCyu9SM6R$822531647fcca54e30c52901eb99d097f3c1e0a5840c4927bd07656f2010ab29",
+    "role": "administrateur"
+  },
+  {
+    "id": "U02",
+    "nom": "Khali",
+    "prenom": "Sanae",
+    "email": "s.khali@moncampus.edu",
+    "mot_de_passe": "pbkdf2:sha256:600000$TjnjaGJ53vgKesAw$87b4996397389b0d82ac229bc8939a601315794300aa17e528a39dea074a90b3",
+    "role": "enseignant"
+  },
+  {
+    "id": "U03",
+    "nom": "Amrani",
+    "prenom": "Salma",
+    "email": "salma.amrani@etu.moncampus.edu",
+    "mot_de_passe": "pbkdf2:sha256:600000$RbvicExB7FPRFe9S$8f8c0f46182d8752a369be09c8b15a673f2fa8c4a7c26ae5a0ff9da14e363f60",
+    "role": "etudiant"
+  },
+  {
+    "id": "U04",
+    "nom": "Bounakhla",
+    "prenom": "Abdelghafour",
+    "email": "bounakhla.abdelghafour@etu.moncampus.edu",
+    "mot_de_passe": "pbkdf2:sha256:600000$dsoUMDfrkY6Js0ov$1312efcb63e00cf1dc615165d5683f7ad3bf358f303b7458da1a3c1f553d8823",
+    "role": "etudiant"
+  }
+]

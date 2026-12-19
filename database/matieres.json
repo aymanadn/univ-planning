@@ -1,0 +1,59 @@
+[
+  {
+    "id": "MAT_INFO_01",
+    "nom": "Programmation Python",
+    "filiere_id": "FIL_INFO",
+    "enseignant_id": "ENS01",
+    "heures_cm": 2,
+    "heures_td": 2,
+    "heures_tp": 2,
+    "equipements_requis_cm": [],
+    "equipements_requis_tp": [
+      "pc"
+    ]
+  },
+  {
+    "id": "MAT_ELEC_01",
+    "nom": "Électronique Numérique",
+    "filiere_id": "FIL_ELEC",
+    "enseignant_id": "ENS01",
+    "heures_cm": 2,
+    "heures_td": 2,
+    "heures_tp": 0,
+    "equipements_requis_cm": [],
+    "equipements_requis_tp": []
+  },
+  {
+    "id": "MAT_MECA_01",
+    "nom": "Mécanique des Fluides",
+    "filiere_id": "FIL_MECA",
+    "enseignant_id": "ENS01",
+    "heures_cm": 2,
+    "heures_td": 2,
+    "heures_tp": 0,
+    "equipements_requis_cm": [],
+    "equipements_requis_tp": []
+  },
+  {
+    "id": "MAT_BIO_01",
+    "nom": "Biologie Cellulaire",
+    "filiere_id": "FIL_BIO",
+    "enseignant_id": "ENS01",
+    "heures_cm": 2,
+    "heures_td": 0,
+    "heures_tp": 2,
+    "equipements_requis_cm": [],
+    "equipements_requis_tp": []
+  },
+  {
+    "id": "MAT_GEO_01",
+    "nom": "Minéralogie",
+    "filiere_id": "FIL_GEO",
+    "enseignant_id": "ENS01",
+    "heures_cm": 2,
+    "heures_td": 2,
+    "heures_tp": 0,
+    "equipements_requis_cm": [],
+    "equipements_requis_tp": []
+  }
+]
